@@ -1,19 +1,4 @@
-"""
-Usage:
-1) Install uv: https://docs.astral.sh/uv/getting-started/installation
-2) Put this file (main.py) in a new folder.
-3) Download both files into the same folder:
-   - https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.onnx
-   - https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin
-4) Run:
-   uv venv --seed -p 3.12
-   # Windows PowerShell:
-   .venv\Scripts\Activate.ps1
-   # macOS/Linux:
-   # source .venv/bin/activate
-   uv pip install -U kokoro-onnx soundfile espeakng
-   uv run main.py
-"""
+
 
 import soundfile as sf
 from g2p_en import G2p
